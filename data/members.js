@@ -311,7 +311,7 @@ window.MSF_MEMBER_DATA = {
                    {
                        "member_id":  "nagkyoung-jung",
                        "year":  2025,
-                       "award":  "Silver Award, Chemical Engineering Undergraduate Creative Design Competition",
+                       "award":  " Chemical Engineering Undergraduate Creative Design Competition (National)",
                        "result":  "Silver Prize"
                    },
                    {
@@ -323,7 +323,7 @@ window.MSF_MEMBER_DATA = {
                    {
                        "member_id":  "dongyoung-kim",
                        "year":  2025,
-                       "award":  "Silver Award, Chemical Engineering Undergraduate Creative Design Competition",
+                       "award":  " Chemical Engineering Undergraduate Creative Design Competition",
                        "result":  "Silver Prize"
                    },
                    {
@@ -331,6 +331,60 @@ window.MSF_MEMBER_DATA = {
                        "year":  2025,
                        "award":  "Gachon University Talent Award",
                        "result":  "Excellence Award"
+                   },
+                   {
+                       "member_id":  "nagkyoung-jung",
+                       "year":  2026,
+                       "award":  "Chemical Engineering Undergraduate Creative Design Competition (National)",
+                       "result":  "Silver Prize"
+                   },
+                   {
+                       "member_id":  "dongyoung-kim",
+                       "year":  2026,
+                       "award":  "Chemical Engineering Undergraduate Creative Design Competition (National)",
+                       "result":  "Silver Prize"
+                   },
+                   {
+                       "member_id":  "hyemin-kim",
+                       "year":  2026,
+                       "award":  "Chemical Engineering Undergraduate Creative Design Competition (National)",
+                       "result":  "Silver Prize"
+                   },
+                   {
+                       "member_id":  "yeojin-kim",
+                       "year":  2026,
+                       "award":  "Chemical Engineering Undergraduate Creative Design Competition (National)",
+                       "result":  "Silver Prize"
+                   },
+                   {
+                       "member_id":  "nagkyoung-jung",
+                       "year":  2026,
+                       "award":  "Capstone Design Competition (Gyeonggi Region)",
+                       "result":  "Engineering Innovation Award"
+                   },
+                   {
+                       "member_id":  "dongyoung-kim",
+                       "year":  2026,
+                       "award":  "Capstone Design Competition (Gyeonggi Region)",
+                       "result":  "Engineering Innovation Award"
+                   },
+                   {
+                       "member_id":  "hyemin-kim",
+                       "year":  2026,
+                       "award":  "Capstone Design Competition (Gyeonggi Region)",
+                       "result":  "Engineering Innovation Award"
+                   },
+                   {
+                       "member_id":  "yeojin-kim",
+                       "year":  2026,
+                       "award":  "Capstone Design Competition (Gyeonggi Region)",
+                       "result":  "Engineering Innovation Award"
+                   },
+                   {
+                       "member_id":  "jinseok-lee",
+                       "year":  2026,
+                       "award":  "Capstone Design Competition (Gyeonggi Region)",
+                       "result":  "Engineering Innovation Award"
                    }
                ],
     "principal_investigators":  [

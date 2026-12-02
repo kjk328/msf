@@ -1,5 +1,5 @@
 window.MSF_NEWS_DATA = {
-    "updatedAt":  "2026-09-01T07:59:28.3541594+00:00",
+    "updatedAt":  "2026-12-02T04:52:31.6843642+00:00",
     "hero_images":  [
                         {
                             "slot":  3,
@@ -19,6 +19,40 @@ window.MSF_NEWS_DATA = {
                     ],
     "news":  [
                  {
+                     "news_id":  "news-2026-group-activity2",
+                     "date_start":  "2026-10-28",
+                     "date_end":  "",
+                     "category":  "Lab Life",
+                     "title":  "Group Activity: BBQ",
+                     "description":  "",
+                     "images":  [
+                                    "assets/news-gallery/news-2026-group-activity-bbq.png"
+                                ],
+                     "source_url":  "",
+                     "display_order":  2,
+                     "card_width":  "Half",
+                     "image_layout":  "Stacked",
+                     "featured":  false,
+                     "active":  true
+                 },
+                 {
+                     "news_id":  "news-2026-fall-polymer",
+                     "date_start":  "2026-09-28",
+                     "date_end":  "2026-10-01",
+                     "category":  "Conference",
+                     "title":  "2026 IUPAC-PSK50",
+                     "description":  "",
+                     "images":  [
+                                    "assets/news-gallery/news-2026-fall-polymer.jpg"
+                                ],
+                     "source_url":  "",
+                     "display_order":  3,
+                     "card_width":  "Half",
+                     "image_layout":  "Stacked",
+                     "featured":  false,
+                     "active":  true
+                 },
+                 {
                      "news_id":  "news-2026-mingchao-zhang-nus-visit",
                      "date_start":  "2026-08-28",
                      "date_end":  "",
@@ -27,6 +61,23 @@ window.MSF_NEWS_DATA = {
                      "description":  "National University of Singapore의 Mingchao Zhang 교수와 학생들이 MSF 연구실을 방문했습니다.",
                      "images":  [
                                     "assets/news-gallery/news-2026-mingchao-zhang-nus-visit-01.jpg"
+                                ],
+                     "source_url":  "",
+                     "display_order":  4,
+                     "card_width":  "Half",
+                     "image_layout":  "Stacked",
+                     "featured":  false,
+                     "active":  true
+                 },
+                 {
+                     "news_id":  "news-2026-chem-frontier-silver",
+                     "date_start":  "2026-08-28",
+                     "date_end":  "",
+                     "category":  "Award",
+                     "title":  "2026 Chem Frontier 화학공학 대학생 창의설계 경진대회: 🎊은상 수상!🎊",
+                     "description":  "",
+                     "images":  [
+                                    "assets/news-gallery/news-2026-chem-frontier-silver.jpeg"
                                 ],
                      "source_url":  "",
                      "display_order":  1,
@@ -47,7 +98,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2026-group-activity-lotte-world-02.png"
                                 ],
                      "source_url":  "",
-                     "display_order":  2,
+                     "display_order":  5,
                      "card_width":  "Full",
                      "image_layout":  "Side by side",
                      "featured":  true,
@@ -64,7 +115,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2026-mrs-spring-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  3,
+                     "display_order":  6,
                      "card_width":  "Full",
                      "image_layout":  "Stacked",
                      "featured":  true,
@@ -81,7 +132,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2026-psk-spring-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  4,
+                     "display_order":  7,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -98,7 +149,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2026-vips-hbd-03.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  5,
+                     "display_order":  8,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -115,7 +166,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2026-graduation-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  6,
+                     "display_order":  9,
                      "card_width":  "Full",
                      "image_layout":  "Stacked",
                      "featured":  true,
@@ -133,7 +184,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-gachon-talent-award-team-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  7,
+                     "display_order":  10,
                      "card_width":  "Full",
                      "image_layout":  "Stacked",
                      "featured":  true,
@@ -150,7 +201,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-fall-chemical-engineering-03.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  8,
+                     "display_order":  11,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -168,7 +219,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-gachon-capstone-creativity-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  10,
+                     "display_order":  13,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -185,7 +236,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-chem-frontier-silver-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  9,
+                     "display_order":  12,
                      "card_width":  "Full",
                      "image_layout":  "Stacked",
                      "featured":  true,
@@ -203,7 +254,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-fall-festival-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  11,
+                     "display_order":  14,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -220,7 +271,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-end-semester-lunch-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  12,
+                     "display_order":  15,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -237,7 +288,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-summer_school-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  13,
+                     "display_order":  16,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -255,7 +306,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-minseong-talent-award-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  14,
+                     "display_order":  17,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -273,7 +324,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-kist-seminar-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  15,
+                     "display_order":  18,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -291,7 +342,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-teachers-day-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  16,
+                     "display_order":  19,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -308,7 +359,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-spring-polymer-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  17,
+                     "display_order":  20,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -325,7 +376,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-march-birthday-05.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  18,
+                     "display_order":  21,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -343,7 +394,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2025-hyeseoung-graduation-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  19,
+                     "display_order":  22,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -361,7 +412,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2024-lab-dinner-02.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  20,
+                     "display_order":  23,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -378,7 +429,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2024-polymer-conference-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  21,
+                     "display_order":  24,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
@@ -395,7 +446,7 @@ window.MSF_NEWS_DATA = {
                                     "assets/news-gallery/news-2024-polymer-academy-01.jpg"
                                 ],
                      "source_url":  "https://sites.google.com/view/ecmslab/board/gallery?authuser=0",
-                     "display_order":  22,
+                     "display_order":  25,
                      "card_width":  "Half",
                      "image_layout":  "Stacked",
                      "featured":  false,
